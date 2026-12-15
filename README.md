@@ -196,27 +196,23 @@ The menu uses `Scanner` and `nextLine()` to read user input.
 
 ### 4.1 Basic HashMap Operations
 
-![Basic HashMap Operations](Lab7_ScreenShots/Screenshot 2026-12-16 000435.png)
+![Basic HashMap Operations](Lab7_ScreenShots/Screenshot%202026-12-16%20000435.png)
 
-### 4.2 Student Object Management
+### 4.2 Product Inventory
 
-![Student Management](Screenshot 2026-12-16 010515.png)
+![Product Inventory](Lab7_ScreenShots/Screenshot%202026-12-15%20225747.png)
 
-### 4.3 Product Inventory
+### 4.3 Student Directory
 
-![Product Inventory](Screenshot 2026-12-15 225747.png)
+![Student Directory](Lab7_ScreenShots/Screenshot%202026-12-16%20005154.png)
 
-### 4.4 Student Directory
+### 4.4 Library Book Tracker
 
-![Student Directory](Screenshot 2026-12-16 005154.png)
+![Library Book Tracker](Lab7_ScreenShots/Screenshot%202026-12-16%20010515.png)
 
-### 4.5 Library Book Tracker
+### 4.5 Frequency Counter
 
-![Library Book Tracker](Screenshot 2026-12-16 010515.png)
-
-### 4.6 Frequency Counter
-
-![Frequency Counter](Screenshot 2026-12-16 010723.png)
+![Frequency Counter](Lab7_ScreenShots/Screenshot%202026-12-16%20010723.png)
 
 
 ## 5. Complexity Analysis
