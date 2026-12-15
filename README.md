@@ -193,31 +193,30 @@ A book remains in the HashMap when its available copies reach zero. This allows 
 The menu uses `Scanner` and `nextLine()` to read user input.
 
 ## 4. Output (Screenshots or Logs)
-## 4. Output (Screenshots or Logs)
 
 ### 4.1 Basic HashMap Operations
 
-![Basic HashMap Operations]()
+![Basic HashMap Operations](Screenshot 2026-12-16 000435.png)
 
 ### 4.2 Student Object Management
 
-![Student Management]()
+![Student Management](Screenshot 2026-12-16 010515.png)
 
 ### 4.3 Product Inventory
 
-![Product Inventory]()
+![Product Inventory](Screenshot 2026-12-15 225747.png)
 
 ### 4.4 Student Directory
 
-![Student Directory]()
+![Student Directory](Screenshot 2026-12-16 005154.png)
 
 ### 4.5 Library Book Tracker
 
-![Library Book Tracker]()
+![Library Book Tracker](Screenshot 2026-12-16 010515.png)
 
 ### 4.6 Frequency Counter
 
-![Frequency Counter]()
+![Frequency Counter](Screenshot 2026-12-16 010723.png)
 
 
 ## 5. Complexity Analysis
