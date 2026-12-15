@@ -196,7 +196,7 @@ The menu uses `Scanner` and `nextLine()` to read user input.
 
 ### 4.1 Basic HashMap Operations
 
-![Basic HashMap Operations](Screenshot 2026-12-16 000435.png)
+![Basic HashMap Operations](Lab7_ScreenShots/Screenshot 2026-12-16 000435.png)
 
 ### 4.2 Student Object Management
 
